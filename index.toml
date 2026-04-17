@@ -11,3 +11,10 @@
 #   tags        = ["tag1", "tag2"]
 
 # No packages yet — be the first to publish!
+
+["klhjensen/novo-testlib"]
+description = "A simple test library: square, is_even, clamp, repeat_str"
+git         = "https://github.com/klhjensen/novo-testlib"
+latest      = "v0.1.0"
+author      = "klhjensen"
+tags        = ["math", "strings", "test"]
