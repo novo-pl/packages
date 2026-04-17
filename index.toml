@@ -1,0 +1,13 @@
+# Novo Package Registry Index
+# Auto-generated entries should not be edited by hand.
+# To publish a package, open a pull request adding your entry below.
+#
+# Format:
+#   ["author/package"]
+#   description = "..."
+#   git         = "https://github.com/author/package"
+#   latest      = "v0.1.0"
+#   author      = "author"
+#   tags        = ["tag1", "tag2"]
+
+# No packages yet — be the first to publish!
